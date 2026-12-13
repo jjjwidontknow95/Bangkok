@@ -72,7 +72,6 @@ main{padding-top:calc(56px + env(safe-area-inset-top,0px))}
 section{padding-block:40px 8px;scroll-margin-top:60px}
 .sec-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
 .sec-head h2{font-size:28px}
-.sec-head .eyebrow{font-family:var(--num);font-size:12px;letter-spacing:.14em;color:var(--orange);font-weight:800;text-transform:uppercase}
 .sec-head svg{flex:none}
 .lead{margin-bottom:14px;font-size:14px;color:var(--ink-2);font-weight:700;max-width:62ch}
 
@@ -116,7 +115,6 @@ section{padding-block:40px 8px;scroll-margin-top:60px}
 .leg .meta span{background:var(--soft);border:2px solid var(--line);border-radius:8px;padding:1px 9px}
 .leg .meta .no{background:var(--gold);color:var(--on-gold);border-color:var(--gold)}
 .leg .date{font-size:12px;color:var(--ink-2);font-weight:700;grid-column:1/-1;margin-bottom:-6px}
-.fnote{font-size:13px;color:var(--ink-2);font-weight:700;margin-top:12px}
 
 /* 标签 */
 .tag{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:900;padding:1px 8px;border-radius:7px;border:2px solid var(--line);line-height:1.5;white-space:nowrap}
@@ -204,7 +202,6 @@ section{padding-block:40px 8px;scroll-margin-top:60px}
 .eat-group h3{font-size:20px;display:flex;align-items:center;gap:8px;margin-bottom:8px}
 .opt-group{margin-bottom:16px}
 .opt-group h3{font-size:20px;display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px}
-.opt-group h3 .fit{font-family:var(--body);font-size:12px;font-weight:900;color:var(--ink-2);background:var(--soft);border-radius:8px;padding:1px 9px}
 footer{padding:40px 0 32px;text-align:center;color:var(--ink-2);font-size:13px;font-weight:700}
 
 /* 记账 */
@@ -394,29 +391,28 @@ html[lang="ms"] .mrow,html[lang="ms"] .conv .crow{grid-template-columns:78px 1fr
   <div class="wrap">
     <div class="sec-head">
       <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="6" fill="#FCE9C8" stroke="#2A1C12" stroke-width="2"/><path d="M7 24 L29 13 L33 15 L22 26 L24 33 L21 33 L17 28 L11 30 L9 28 L14 24Z" fill="#13615C" stroke="#2A1C12" stroke-width="2" stroke-linejoin="round"/></svg>
-      <div><div class="eyebrow">Flights</div><h2 data-i18n>去回程</h2></div>
+      <div><h2 data-i18n>航班</h2></div>
     </div>
     <article class="pcard tile">
       <div class="pcard-head">
         <h3 data-i18n>爸爸 · 妈妈 · 弟弟</h3>
         <span class="tag tr-plane" data-i18n>AirAsia · 已买</span>
-        <span class="who tag c-bkk" data-i18n>去程跟 Jw 同一班</span>
       </div>
       <div class="leg">
-        <div class="date" data-i18n>2/11 四 · 去程 · 已买 · 4 人同一班</div>
+        <div class="date" data-i18n>2/11 四 · 去程 · 4 人同一班</div>
         <div><div class="ap">KUL</div><div class="tm">11:50</div><div class="nm" data-i18n>吉隆坡 T2（klia2）</div></div>
         <div class="mid"><span data-i18n>约 2h15m</span><div class="line"></div><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 13 L16 6 L19 7 L12 14 L13 18 L11 18 L9 15 L5 16 L4 15 L7 13Z" fill="currentColor"/></svg></div>
-        <div class="to"><div class="ap">DMK</div><div class="tm">13:05</div><div class="nm" data-i18n>曼谷 廊曼 2/11 四</div></div>
-        <div class="meta"><span class="no">AK882</span><span data-i18n>直飞</span><span data-i18n>泰国时间比马来西亚慢 1 小时</span></div>
+        <div class="to"><div class="ap">DMK</div><div class="tm">13:05</div><div class="nm" data-i18n>曼谷 廊曼</div></div>
+        <div class="meta"><span class="no">AK882</span><span data-i18n>直飞</span><span data-i18n>泰国慢 1 小时</span></div>
       </div>
       <div class="leg">
-        <div class="date" data-i18n>2/15 一 · 回程 · 已买 · 爸爸、妈妈、弟弟</div>
+        <div class="date" data-i18n>2/15 一 · 回程</div>
         <div><div class="ap">DMK</div><div class="tm">16:50</div><div class="nm" data-i18n>曼谷 廊曼</div></div>
         <div class="mid"><span data-i18n>约 2h20m</span><div class="line"></div><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 13 L16 6 L19 7 L12 14 L13 18 L11 18 L9 15 L5 16 L4 15 L7 13Z" fill="currentColor"/></svg></div>
-        <div class="to"><div class="ap">KUL</div><div class="tm">20:10</div><div class="nm" data-i18n>吉隆坡 T2 2/15 一</div></div>
-        <div class="meta"><span class="no">AK887</span><span data-i18n>直飞</span><span data-i18n>Jw 不坐这班</span></div>
+        <div class="to"><div class="ap">KUL</div><div class="tm">20:10</div><div class="nm" data-i18n>吉隆坡 T2</div></div>
+        <div class="meta"><span class="no">AK887</span><span data-i18n>直飞</span></div>
       </div>
-      <div class="leg"><div class="meta" style="grid-column:1/-1"><span class="no" data-i18n>行李</span><span data-i18n>三人合买一件 20kg 托运</span><span data-i18n>各自 7kg 手提</span></div></div>
+      <div class="leg"><div class="meta" style="grid-column:1/-1"><span class="no" data-i18n>行李</span><span data-i18n>三人共一件 20kg 托运</span><span data-i18n>各 7kg 手提</span></div></div>
     </article>
     <article class="pcard tile">
       <div class="pcard-head">
@@ -425,21 +421,20 @@ html[lang="ms"] .mrow,html[lang="ms"] .conv .crow{grid-template-columns:78px 1fr
         <span class="who tag c-bkk" data-i18n>2/15 后留在曼谷</span>
       </div>
       <div class="leg">
-        <div class="date" data-i18n>2/11 四 · 去程 · 已买 · 跟家人同一班</div>
+        <div class="date" data-i18n>2/11 四 · 去程 · 跟家人同一班</div>
         <div><div class="ap">KUL</div><div class="tm">11:50</div><div class="nm" data-i18n>吉隆坡 T2（klia2）</div></div>
         <div class="mid"><span data-i18n>约 2h15m</span><div class="line"></div><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 13 L16 6 L19 7 L12 14 L13 18 L11 18 L9 15 L5 16 L4 15 L7 13Z" fill="currentColor"/></svg></div>
-        <div class="to"><div class="ap">DMK</div><div class="tm">13:05</div><div class="nm" data-i18n>曼谷 廊曼 2/11 四</div></div>
+        <div class="to"><div class="ap">DMK</div><div class="tm">13:05</div><div class="nm" data-i18n>曼谷 廊曼</div></div>
         <div class="meta"><span class="no">AK882</span><span data-i18n>亚航 · 直飞</span><span data-i18n>含托运</span></div>
       </div>
       <div class="leg">
-        <div class="date" data-i18n="jw-ret">2/18 四 · 自己飞台北 · <span class="tbd">待买（12 月买）</span></div>
+        <div class="date" data-i18n="jw-ret">2/18 四 · 飞台北 · <span class="tbd">待买（12 月）</span></div>
         <div><div class="ap">BKK</div><div class="tm">14:35</div><div class="nm" data-i18n>曼谷 素万那普</div></div>
         <div class="mid"><span data-i18n>约 3h40m</span><div class="line"></div><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 13 L16 6 L19 7 L12 14 L13 18 L11 18 L9 15 L5 16 L4 15 L7 13Z" fill="currentColor"/></svg></div>
         <div class="to"><div class="ap">TPE</div><div class="tm">19:15</div><div class="nm" data-i18n>台北 桃园 T2</div></div>
-        <div class="meta"><span class="no" data-i18n>长荣航空</span><span data-i18n>直飞</span><span data-i18n>含 23kg 托运</span><span data-i18n>2/16–2/17 去泰国办公室</span></div>
+        <div class="meta"><span class="no" data-i18n>长荣航空</span><span data-i18n>直飞</span><span data-i18n>含 23kg 托运</span></div>
       </div>
     </article>
-    <p class="fnote" data-i18n>去程 4 个人同一班 AK882，一起到廊曼。廊曼（DMK）是亚航用的旧机场，离市区约 45–60 分钟车程。Jw 2/18 回台北是从素万那普（BKK）飞。</p>
   </div>
 </section>
 
@@ -448,9 +443,8 @@ html[lang="ms"] .mrow,html[lang="ms"] .conv .crow{grid-template-columns:78px 1fr
   <div class="wrap">
     <div class="sec-head">
       <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="6" fill="#FCE9C8" stroke="#2A1C12" stroke-width="2"/><path d="M20 5 L23 16 L25 33 H15 L17 16Z" fill="#F4EAD8" stroke="#2A1C12" stroke-width="2" stroke-linejoin="round"/><path d="M16 22 H24 M15.5 28 H24.5" stroke="#2A1C12" stroke-width="1.6"/><circle cx="20" cy="18" r="1.8" fill="#D9541E"/></svg>
-      <div><div class="eyebrow">Itinerary</div><h2 data-i18n>每日行程</h2></div>
+      <div><h2 data-i18n>行程</h2></div>
     </div>
-    <p class="lead" data-i18n="days-lead">4 晚都住水门 Pratunam 同一间 Airbnb 公寓。曼谷 2 月白天约 33°C，户外排早上、中午回室内或休息、傍晚再出门。</p>
     <div class="daytabs" role="tablist" aria-label="选择日期" id="daytabs"></div>
     <div id="daypanel" role="tabpanel"></div>
   </div>
@@ -461,7 +455,7 @@ html[lang="ms"] .mrow,html[lang="ms"] .conv .crow{grid-template-columns:78px 1fr
   <div class="wrap">
     <div class="sec-head">
       <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="6" fill="#FCE9C8" stroke="#2A1C12" stroke-width="2"/><path d="M10 21 L17 28 L30 12" fill="none" stroke="#3C7D3A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <div><div class="eyebrow">Checklist</div><h2 data-i18n>出发前打勾</h2></div>
+      <div><h2 data-i18n>出发前清单</h2></div>
     </div>
     <ul class="todo" id="todolist"></ul>
     <div class="todo-foot"><span id="todo-count">0 / 0 完成</span><button type="button" id="todo-reset" data-i18n>全部清除</button></div>
@@ -473,15 +467,15 @@ html[lang="ms"] .mrow,html[lang="ms"] .conv .crow{grid-template-columns:78px 1fr
   <div class="wrap">
     <div class="sec-head">
       <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="6" fill="#FCE9C8" stroke="#2A1C12" stroke-width="2"/><circle cx="20" cy="20" r="11" fill="#E2A72E" stroke="#2A1C12" stroke-width="2"/><text x="20" y="25" font-size="14" font-weight="800" text-anchor="middle" fill="#2A1C12" font-family="Fraunces, Georgia, serif">฿</text></svg>
-      <div><div class="eyebrow">Money</div><h2 data-i18n>记账 · 换算</h2></div>
+      <div><h2 data-i18n>记账</h2></div>
     </div>
-    <p class="lead" data-i18n>只存在这支手机。泰铢、马币都能记，自动换算。</p>
+    <p class="lead" data-i18n>只存在这支手机</p>
 
     <h3 class="mh" data-i18n>快速换算</h3>
     <div class="conv tile">
       <div class="crow"><span data-i18n>泰铢 ฿</span><input id="cv-thb" type="number" inputmode="decimal" min="0" placeholder="0"></div>
       <div class="crow"><span data-i18n>马币 RM</span><input id="cv-myr" type="number" inputmode="decimal" min="0" placeholder="0"></div>
-      <p class="note-sm" id="cv-note">1 RM = 7.5 泰铢（可以在下面“设定”改）</p>
+      <p class="note-sm" id="cv-note">1 RM = 7.5 泰铢</p>
     </div>
 
     <div class="mtotal tile" aria-live="polite">
@@ -512,7 +506,7 @@ html[lang="ms"] .mrow,html[lang="ms"] .conv .crow{grid-template-columns:78px 1fr
 
     <div id="m-split-wrap" hidden>
       <h3 class="mh" data-i18n>分账（4 人平分）</h3>
-      <div class="split-box tile"><dl class="kv" id="m-split"></dl><p class="note-sm" style="margin-top:8px" data-i18n>正数＝要拿回，负数＝要还。只算“全部”的记录，不分日期。</p></div>
+      <div class="split-box tile"><dl class="kv" id="m-split"></dl><p class="note-sm" style="margin-top:8px" data-i18n>算全部记录，不分日期</p></div>
     </div>
 
     <h3 class="mh" data-i18n>明细</h3>
@@ -534,7 +528,7 @@ html[lang="ms"] .mrow,html[lang="ms"] .conv .crow{grid-template-columns:78px 1fr
   <div class="wrap">
     <div class="sec-head">
       <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="6" fill="#FCE9C8" stroke="#2A1C12" stroke-width="2"/><path d="M11 34 V16 h3 v-4 h3 v-4 h6 v4 h3 v4 h3 V34Z" fill="#13615C" stroke="#2A1C12" stroke-width="2" stroke-linejoin="round"/><rect x="17" y="26" width="6" height="8" fill="#D9541E" stroke="#2A1C12" stroke-width="1.5"/><g fill="#FFFFFF"><rect x="14" y="18" width="4" height="4"/><rect x="22" y="18" width="4" height="4"/></g></svg>
-      <div><div class="eyebrow">Stay</div><h2 data-i18n>住宿（已订）</h2></div>
+      <div><h2 data-i18n>住宿（已订）</h2></div>
     </div>
     <article class="stay tile">
       <div class="stay-art">
@@ -556,14 +550,13 @@ html[lang="ms"] .mrow,html[lang="ms"] .conv .crow{grid-template-columns:78px 1fr
       </div>
       <div class="stay-body">
         <h3 data-i18n>INDRA CONDOMINIUM · 水门 Pratunam</h3>
-        <div class="en" data-i18n>Airbnb · 2/11 四 入住，2/15 一 退房 · 4 人（Jw 2/15 后另外住）</div>
+        <div class="en" data-i18n>Airbnb · 2/11 四 – 2/15 一 · 4 人</div>
         <dl class="kv">
-          <dt data-i18n>状态</dt><dd data-i18n>已订</dd>
-          <dt data-i18n>地点</dt><dd data-i18n="stay-loc">水门批发市场旁边的老公寓。走路：7-Eleven 1 分钟、水门市场 1 分钟、Platinum 10 分钟、Central World／Big C 15 分钟、暹罗 20 分钟。<a href="https://www.google.com/maps/search/?api=1&amp;query=Indra+Condominium+Pratunam+Bangkok" target="_blank" rel="noopener">地图</a></dd>
-          <dt data-i18n>入住</dt><dd data-i18n>14:00 起。14:00–18:00 屋主 Arty 会当面给钥匙；18:00 以后自助入住，当天屋主会传说明。入住前 2 天屋主会传从机场过去的交通说明。房号看 Airbnb 讯息。</dd>
-          <dt data-i18n>退房</dt><dd data-i18n>2/15 中午 12:00 前。</dd>
-          <dt data-i18n>房里有</dt><dd data-i18n>冷气、WiFi、电梯、吹风机、熨斗、毛巾、沐浴乳洗发精、微波炉、热水壶、冰箱、餐具、电视、水和泡面零食。</dd>
-          <dt data-i18n>注意</dt><dd data-i18n>是本地老公寓，没有前台、没有大厅、没有每天打扫。房间内禁烟；电梯不能搬重物。</dd>
+          <dt data-i18n>地点</dt><dd data-i18n="stay-loc">走路：7-Eleven 1 分钟・水门市场 1 分钟・Platinum 10 分钟・Central World／Big C 15 分钟・暹罗 20 分钟 <a href="https://www.google.com/maps/search/?api=1&amp;query=Indra+Condominium+Pratunam+Bangkok" target="_blank" rel="noopener">地图</a></dd>
+          <dt data-i18n>入住</dt><dd data-i18n>14:00–18:00 屋主 Arty 当面给钥匙・18:00 后自助入住，当天传说明・房号看 Airbnb 讯息</dd>
+          <dt data-i18n>退房</dt><dd data-i18n>2/15 中午 12:00 前</dd>
+          <dt data-i18n>房里有</dt><dd data-i18n>冷气、WiFi、电梯、冰箱、微波炉、热水壶、餐具、吹风机、熨斗、毛巾、沐浴乳洗发精</dd>
+          <dt data-i18n>注意</dt><dd data-i18n>没有前台・没有每天打扫・房内禁烟・电梯不能搬重物</dd>
         </dl>
       </div>
     </article>
@@ -575,9 +568,9 @@ html[lang="ms"] .mrow,html[lang="ms"] .conv .crow{grid-template-columns:78px 1fr
   <div class="wrap">
     <div class="sec-head">
       <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="6" fill="#FCE9C8" stroke="#2A1C12" stroke-width="2"/><path d="M8 20 h24 a12 10 0 0 1 -24 0Z" fill="#E2A72E" stroke="#2A1C12" stroke-width="2" stroke-linejoin="round"/><path d="M15 16 q2 -4 0 -8 M20 16 q2 -4 0 -8 M25 16 q2 -4 0 -8" fill="none" stroke="#D9541E" stroke-width="2" stroke-linecap="round"/></svg>
-      <div><div class="eyebrow">Must eat</div><h2 data-i18n>曼谷好吃的</h2></div>
+      <div><h2 data-i18n>好吃</h2></div>
     </div>
-    <p class="lead" data-i18n="eat-lead">曼谷常见推荐，<b>示意，未逐一查证</b>。点了直接开 Google Maps，营业时间出发前再确认。</p>
+    <p class="lead" data-i18n="eat-lead"><b>未逐一查证</b>，营业时间出发前再确认</p>
     <div id="eat-list"></div>
   </div>
 </section>
@@ -587,16 +580,15 @@ html[lang="ms"] .mrow,html[lang="ms"] .conv .crow{grid-template-columns:78px 1fr
   <div class="wrap">
     <div class="sec-head">
       <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="6" fill="#FCE9C8" stroke="#2A1C12" stroke-width="2"/><path d="M12 30 L20 8 L28 30 L20 25Z" fill="#13615C" stroke="#2A1C12" stroke-width="2" stroke-linejoin="round"/></svg>
-      <div><div class="eyebrow">Plan B</div><h2 data-i18n>备案口袋名单</h2></div>
+      <div><h2 data-i18n>备案</h2></div>
     </div>
-    <p class="lead" data-i18n>下雨、太热、累了或时间多出来时的替代。</p>
     <div id="options-list"></div>
   </div>
 </section>
 </main>
 
 <footer>
-  <p data-i18n>2027.2.11 – 2.15 · Jw · 爸爸 · 妈妈 · 弟弟</p>
+  <p data-i18n>2027.2.11 – 2.15</p>
 </footer>
 <script>
 (function(){
@@ -607,25 +599,25 @@ html[lang="ms"] .mrow,html[lang="ms"] .conv .crow{grid-template-columns:78px 1fr
   /* 资料物件的字段 x 有 x_ms 就是马来文版 */
   function tx(o, k){ return (LANG === 'ms' && o[k + '_ms'] != null) ? o[k + '_ms'] : o[k]; }
   /* 静态 HTML：data-i18n（空值＝用中文原文当 key；有值＝指定 key） */
-  var STATIC_MS = {"首页": "Utama", "航班": "Penerbangan", "行程": "Jadual", "记账": "Belanja", "清单": "Senarai", "住宿": "Penginapan", "好吃": "Makan", "备案": "Plan B", "天": "hari", "时": "jam", "分": "minit", "去回程": "Pergi &amp; balik", "爸爸 · 妈妈 · 弟弟": "Ayah · Ibu · Adik", "AirAsia · 已买": "AirAsia · Sudah beli", "去程跟 Jw 同一班": "Pergi sama penerbangan dengan Jw", "2/11 四 · 去程 · 已买 · 4 人同一班": "11/2 Khamis · Pergi · Sudah beli · 4 orang sama penerbangan", "吉隆坡 T2（klia2）": "KL T2 (klia2)", "约 2h15m": "± 2j 15m", "约 2h20m": "± 2j 20m", "约 3h40m": "± 3j 40m", "曼谷 廊曼 2/11 四": "Bangkok Don Mueang 11/2 Khamis", "直飞": "Penerbangan terus", "泰国时间比马来西亚慢 1 小时": "Waktu Thailand lambat 1 jam daripada Malaysia", "2/15 一 · 回程 · 已买 · 爸爸、妈妈、弟弟": "15/2 Isnin · Balik · Sudah beli · Ayah, Ibu, Adik", "曼谷 廊曼": "Bangkok Don Mueang", "吉隆坡 T2 2/15 一": "KL T2 15/2 Isnin", "Jw 不坐这班": "Jw tak naik penerbangan ini", "行李": "Bagasi", "三人合买一件 20kg 托运": "Bertiga kongsi satu beg 20kg", "各自 7kg 手提": "Seorang 7kg beg tangan", "去程已买 · 回程待买": "Pergi sudah beli · Balik belum beli", "2/15 后留在曼谷": "Tinggal di Bangkok selepas 15/2", "2/11 四 · 去程 · 已买 · 跟家人同一班": "11/2 Khamis · Pergi · Sudah beli · Sama dengan keluarga", "亚航 · 直飞": "AirAsia · Terus", "含托运": "Termasuk bagasi", "曼谷 素万那普": "Bangkok Suvarnabhumi", "台北 桃园 T2": "Taipei Taoyuan T2", "长荣航空": "EVA Air", "含 23kg 托运": "Termasuk bagasi 23kg", "2/16–2/17 去泰国办公室": "16–17/2 ke pejabat Thailand", "去程 4 个人同一班 AK882，一起到廊曼。廊曼（DMK）是亚航用的旧机场，离市区约 45–60 分钟车程。Jw 2/18 回台北是从素万那普（BKK）飞。": "Pergi, kita berempat naik AK882 yang sama ke Don Mueang. Don Mueang (DMK) ialah lapangan terbang lama yang AirAsia guna, kira-kira 45–60 minit ke bandar. Jw balik ke Taipei pada 18/2 dari Suvarnabhumi (BKK).", "每日行程": "Jadual harian", "出发前打勾": "Senarai semak sebelum bertolak", "全部清除": "Kosongkan semua", "记账 · 换算": "Belanja · Tukar wang", "只存在这支手机。泰铢、马币都能记，自动换算。": "Disimpan dalam telefon ini sahaja. Boleh rekod Baht atau Ringgit, ditukar secara automatik.", "快速换算": "Tukar cepat", "泰铢 ฿": "Baht ฿", "马币 RM": "Ringgit RM", "金额": "Jumlah", "币别": "Mata wang", "฿ 泰铢": "฿ Baht", "RM 马币": "RM Ringgit", "谁付": "Siapa bayar", "爸爸": "Ayah", "妈妈": "Ibu", "弟弟": "Adik", "付款": "Cara bayar", "现金": "Tunai", "刷卡": "Kad", "分类": "Kategori", "日期": "Tarikh", "备注": "Nota", "记一笔": "Simpan", "分账（4 人平分）": "Kongsi bayar (bahagi 4)", "正数＝要拿回，负数＝要还。只算“全部”的记录，不分日期。": "“Patut dapat balik” = orang lain kena bayar dia; “kena bayar balik” = dia kena bayar orang lain. Kira semua rekod, tak ikut tarikh.", "明细": "Butiran", "设定": "Tetapan", "汇率": "Kadar", "1 马币 RM =": "1 Ringgit RM =", "泰铢": "Baht", "复制成表格": "Salin sebagai jadual", "清空所有记账": "Padam semua rekod", "住宿（已订）": "Penginapan (sudah tempah)", "INDRA CONDOMINIUM · 水门 Pratunam": "INDRA CONDOMINIUM · Pratunam", "Airbnb · 2/11 四 入住，2/15 一 退房 · 4 人（Jw 2/15 后另外住）": "Airbnb · Masuk 11/2 Khamis, keluar 15/2 Isnin · 4 orang (Jw tinggal tempat lain selepas 15/2)", "状态": "Status", "已订": "Sudah tempah", "地点": "Lokasi", "入住": "Daftar masuk", "退房": "Daftar keluar", "房里有": "Kemudahan", "注意": "Perhatian", "14:00 起。14:00–18:00 屋主 Arty 会当面给钥匙；18:00 以后自助入住，当天屋主会传说明。入住前 2 天屋主会传从机场过去的交通说明。房号看 Airbnb 讯息。": "Mulai 14:00. Pukul 14:00–18:00 tuan rumah Arty serah kunci sendiri; selepas 18:00 masuk sendiri, tuan rumah akan hantar arahan pada hari itu. 2 hari sebelum, tuan rumah akan hantar cara pergi dari lapangan terbang. Nombor bilik lihat mesej Airbnb.", "2/15 中午 12:00 前。": "15/2, sebelum 12:00 tengah hari.", "冷气、WiFi、电梯、吹风机、熨斗、毛巾、沐浴乳洗发精、微波炉、热水壶、冰箱、餐具、电视、水和泡面零食。": "Aircond, WiFi, lif, pengering rambut, seterika, tuala, sabun mandi dan syampu, microwave, cerek, peti sejuk, pinggan mangkuk, TV, air minuman, mi segera dan snek.", "是本地老公寓，没有前台、没有大厅、没有每天打扫。房间内禁烟；电梯不能搬重物。": "Kondo lama tempatan: tiada kaunter depan, tiada lobi, tiada pembersihan setiap hari. Dilarang merokok dalam bilik; lif tak boleh angkat barang berat.", "曼谷好吃的": "Makanan sedap di Bangkok", "备案口袋名单": "Senarai Plan B", "下雨、太热、累了或时间多出来时的替代。": "Pilihan lain kalau hujan, terlalu panas, penat atau ada masa lebih.", "2027.2.11 – 2.15 · Jw · 爸爸 · 妈妈 · 弟弟": "2027.2.11 – 2.15 · Jw · Ayah · Ibu · Adik", "brand": "Bangkok <b>5 Hari</b>", "htitle": "Bangkok<i>·</i>5 Hari", "route": "<span class=\"bkk\">Erawan · Banthat Thong</span><em>→</em><span class=\"trip\">Maeklong＋Kelip-kelip</span><em>→</em><span class=\"bkk\">🎂 Chatuchak · Senja Wat Arun</span><em>→</em><span class=\"bkk\">ICONSIAM · Jodd Fairs</span><em>→</em><span class=\"bkk\">Balik</span>", "who": "Jw · Ayah · Ibu · Adik　11/2 (Khamis) – 15/2 (Isnin) 2027, mula hari keenam Tahun Baru Cina", "days-lead": "Empat malam tinggal di apartmen Airbnb yang sama di Pratunam. Siang bulan Februari di Bangkok kira-kira 33°C: aktiviti luar pada waktu pagi, tengah hari masuk bangunan berhawa dingin atau rehat, petang baru keluar semula.", "jw-ret": "18/2 Khamis · Terbang sendiri ke Taipei · <span class=\"tbd\">Belum beli (beli bulan Disember)</span>", "stay-loc": "Kondo lama sebelah pasar borong Pratunam. Jalan kaki: 7-Eleven 1 minit, Pasar Pratunam 1 minit, Platinum 10 minit, Central World／Big C 15 minit, Siam 20 minit. <a href=\"https://www.google.com/maps/search/?api=1&amp;query=Indra+Condominium+Pratunam+Bangkok\" target=\"_blank\" rel=\"noopener\">Peta</a>", "eat-lead": "Cadangan biasa di Bangkok, <b>sekadar contoh, belum disemak satu per satu</b>. Tekan untuk buka Google Maps; semak waktu buka sebelum pergi.", "ph-note": "Cth: mi bot, Grab"};
+  var STATIC_MS = {"首页": "Utama", "航班": "Penerbangan", "行程": "Jadual", "记账": "Belanja", "清单": "Senarai", "住宿": "Penginapan", "好吃": "Makan", "备案": "Plan B", "天": "hari", "时": "jam", "分": "minit", "爸爸 · 妈妈 · 弟弟": "Ayah · Ibu · Adik", "AirAsia · 已买": "AirAsia · Sudah beli", "2/11 四 · 去程 · 4 人同一班": "11/2 Khamis · Pergi · 4 orang sama penerbangan", "吉隆坡 T2（klia2）": "KL T2 (klia2)", "约 2h15m": "± 2j 15m", "约 2h20m": "± 2j 20m", "约 3h40m": "± 3j 40m", "直飞": "Penerbangan terus", "泰国慢 1 小时": "Thailand lambat 1 jam", "2/15 一 · 回程": "15/2 Isnin · Balik", "曼谷 廊曼": "Bangkok Don Mueang", "吉隆坡 T2": "KL T2", "行李": "Bagasi", "三人共一件 20kg 托运": "Bertiga kongsi satu beg 20kg", "各 7kg 手提": "Beg tangan 7kg seorang", "去程已买 · 回程待买": "Pergi sudah beli · Balik belum beli", "2/15 后留在曼谷": "Tinggal di Bangkok selepas 15/2", "2/11 四 · 去程 · 跟家人同一班": "11/2 Khamis · Pergi · Sama dengan keluarga", "亚航 · 直飞": "AirAsia · Terus", "含托运": "Termasuk bagasi", "曼谷 素万那普": "Bangkok Suvarnabhumi", "台北 桃园 T2": "Taipei Taoyuan T2", "长荣航空": "EVA Air", "含 23kg 托运": "Termasuk bagasi 23kg", "出发前清单": "Senarai sebelum bertolak", "全部清除": "Kosongkan semua", "只存在这支手机": "Disimpan dalam telefon ini saja", "快速换算": "Tukar cepat", "泰铢 ฿": "Baht ฿", "马币 RM": "Ringgit RM", "金额": "Jumlah", "币别": "Mata wang", "฿ 泰铢": "฿ Baht", "RM 马币": "RM Ringgit", "谁付": "Siapa bayar", "爸爸": "Ayah", "妈妈": "Ibu", "弟弟": "Adik", "付款": "Cara bayar", "现金": "Tunai", "刷卡": "Kad", "分类": "Kategori", "日期": "Tarikh", "备注": "Nota", "记一笔": "Simpan", "分账（4 人平分）": "Kongsi bayar (bahagi 4)", "算全部记录，不分日期": "Kira semua rekod, tak ikut tarikh", "明细": "Butiran", "设定": "Tetapan", "汇率": "Kadar", "1 马币 RM =": "1 Ringgit RM =", "泰铢": "Baht", "复制成表格": "Salin sebagai jadual", "清空所有记账": "Padam semua rekod", "住宿（已订）": "Penginapan (sudah tempah)", "INDRA CONDOMINIUM · 水门 Pratunam": "INDRA CONDOMINIUM · Pratunam", "Airbnb · 2/11 四 – 2/15 一 · 4 人": "Airbnb · 11/2 Khamis – 15/2 Isnin · 4 orang", "地点": "Lokasi", "入住": "Daftar masuk", "退房": "Daftar keluar", "房里有": "Kemudahan", "注意": "Perhatian", "14:00–18:00 屋主 Arty 当面给钥匙・18:00 后自助入住，当天传说明・房号看 Airbnb 讯息": "14:00–18:00 tuan rumah Arty serah kunci sendiri · selepas 18:00 masuk sendiri, arahan dihantar hari itu · nombor bilik lihat mesej Airbnb", "2/15 中午 12:00 前": "15/2, sebelum 12:00 tengah hari", "冷气、WiFi、电梯、冰箱、微波炉、热水壶、餐具、吹风机、熨斗、毛巾、沐浴乳洗发精": "Aircond, WiFi, lif, peti sejuk, microwave, cerek, pinggan mangkuk, pengering rambut, seterika, tuala, sabun mandi dan syampu", "没有前台・没有每天打扫・房内禁烟・电梯不能搬重物": "Tiada kaunter depan · tiada pembersihan harian · dilarang merokok dalam bilik · lif tak boleh angkat barang berat", "2027.2.11 – 2.15": "2027.2.11 – 2.15", "brand": "Bangkok <b>5 Hari</b>", "htitle": "Bangkok<i>·</i>5 Hari", "route": "<span class=\"bkk\">Erawan · Banthat Thong</span><em>→</em><span class=\"trip\">Maeklong＋Kelip-kelip</span><em>→</em><span class=\"bkk\">🎂 Chatuchak · Senja Wat Arun</span><em>→</em><span class=\"bkk\">ICONSIAM · Jodd Fairs</span><em>→</em><span class=\"bkk\">Balik</span>", "who": "Jw · Ayah · Ibu · Adik　11/2 (Khamis) – 15/2 (Isnin) 2027, mula hari keenam Tahun Baru Cina", "jw-ret": "18/2 Khamis · Ke Taipei · <span class=\"tbd\">Belum beli (Disember)</span>", "stay-loc": "Jalan kaki: 7-Eleven 1 minit · Pasar Pratunam 1 minit · Platinum 10 minit · Central World／Big C 15 minit · Siam 20 minit <a href=\"https://www.google.com/maps/search/?api=1&amp;query=Indra+Condominium+Pratunam+Bangkok\" target=\"_blank\" rel=\"noopener\">Peta</a>", "eat-lead": "<b>Belum disemak satu per satu</b>, semak waktu buka sebelum pergi", "ph-note": "Cth: mi bot, Grab"};
   var UI = {
     zh:{must:'必去', book:'要先订', alt:'备案', gmap:'在 Google Maps 打开 ↗', kk:'KKday 商品页 ↗', wk:'星期', done:' 完成',
         all:'全部', allSpend:'全部支出', daySpend:' 支出', paid:' 付', del:'删除', delArm:'再按一次删除',
-        emptyAll:'还没有记账，在上面记第一笔。', emptyDay:'这天还没有记账。',
+        emptyAll:'还没有记账', emptyDay:'这天还没有记账',
         each:'每人', paidX:'付了 ', getBack:'要拿回 ', owe:'要还 ',
         needAmt:'先填金额', saved:'记好了', deleted:'删掉了', rateOk:'汇率更新了', noCopy:'没办法自动复制', noRec:'还没有记账',
         tsvHead:['日期','分类','备注','谁付','金额','币别','泰铢','马币','付款'], tsvOk:'表格复制好了，可以贴到 Excel／Google 表格',
         isEmpty:'本来就是空的', clr:'清空所有记账', clrArm:'再按一次清空（无法恢复）', cleared:'清空了',
-        cv:function(r){ return '1 RM = ' + r + ' 泰铢（可以在下面“设定”改）'; },
+        cv:function(r){ return '1 RM = ' + r + ' 泰铢'; },
         ended:'旅程已结束', going:'旅程进行中', cdNote:'距离 2/11 11:50 起飞（AK882）', title:'曼谷五日游 2027'},
     ms:{must:'Wajib', book:'Perlu tempah', alt:'Plan B', gmap:'Buka di Google Maps ↗', kk:'Halaman KKday ↗', wk:'', done:' selesai',
         all:'Semua', allSpend:'Jumlah perbelanjaan', daySpend:'', paid:' bayar', del:'Padam', delArm:'Tekan sekali lagi untuk padam',
-        emptyAll:'Belum ada rekod. Rekod yang pertama di atas.', emptyDay:'Hari ini belum ada rekod.',
+        emptyAll:'Belum ada rekod', emptyDay:'Hari ini belum ada rekod',
         each:'Seorang', paidX:'bayar ', getBack:'patut dapat balik ', owe:'kena bayar balik ',
         needAmt:'Isi jumlah dulu', saved:'Sudah disimpan', deleted:'Sudah dipadam', rateOk:'Kadar sudah dikemas kini', noCopy:'Tak dapat salin secara automatik', noRec:'Belum ada rekod',
         tsvHead:['Tarikh','Kategori','Nota','Siapa bayar','Jumlah','Mata wang','Baht','Ringgit','Cara bayar'], tsvOk:'Jadual sudah disalin, boleh tampal ke Excel／Google Sheets',
         isEmpty:'Memang sudah kosong', clr:'Padam semua rekod', clrArm:'Tekan sekali lagi untuk padam semua (tak boleh pulih)', cleared:'Semua rekod sudah dipadam',
-        cv:function(r){ return '1 RM = ' + r + ' Baht (boleh tukar di “Tetapan” di bawah)'; },
+        cv:function(r){ return '1 RM = ' + r + ' Baht'; },
         ended:'Perjalanan sudah tamat', going:'Sedang dalam perjalanan', cdNote:'Lagi sebelum berlepas 11/2 11:50 (AK882)', title:'Bangkok 5 Hari 2027'}
   };
   function U(k){ return UI[LANG][k]; }
@@ -645,173 +637,166 @@ html[lang="ms"] .mrow,html[lang="ms"] .conv .crow{grid-template-columns:78px 1fr
   var DAYS = [
     {
       d:'2/11', w:'四', c:'bkk', k:'抵达 · 四面佛', k_ms:'Tiba · Erawan',
-      title:'吉隆坡 → 曼谷 · 水门入住 · 四面佛 · 班塔通路晚餐',
-      title_ms:'KL → Bangkok · Masuk rumah di Pratunam · Erawan Shrine · Makan malam di Banthat Thong',
-      note:'农历初六。4 个人一起搭 11:50 的 AK882 到廊曼，下午到水门的 Airbnb 入住，吃水门鸡饭，走路去四面佛、逛 Central World／Siam Paragon，晚上 Grab 去班塔通路吃晚餐。第一天早点休息。',
-      note_ms:'Hari keenam Tahun Baru Cina. Kita berempat naik AK882 pukul 11:50 ke Don Mueang, petang masuk Airbnb di Pratunam, makan nasi ayam Pratunam, jalan kaki ke Erawan Shrine dan jalan-jalan di Central World／Siam Paragon. Malam naik Grab ke Banthat Thong untuk makan malam. Hari pertama, tidur awal sikit.',
+      title:'吉隆坡 → 曼谷 · 四面佛 · 班塔通路',
+      title_ms:'KL → Bangkok · Erawan Shrine · Banthat Thong',
+      note:'', note_ms:'',
       items:[
         {t:'08:30', tr:'grab', name:'出门去吉隆坡机场 T2', name_ms:'Bertolak ke KLIA T2',
-          p:'11:50 起飞，国际线建议提早 2 小时到 klia2 报到、托运那件 20kg 行李。早餐在家或机场吃。',
-          p_ms:'Kapal terbang berlepas 11:50. Sampai klia2 2 jam awal untuk daftar masuk dan hantar beg 20kg. Sarapan di rumah atau di lapangan terbang.'},
+          p:'国际线提早 2 小时到 klia2 报到・托运 20kg 行李',
+          p_ms:'Sampai klia2 2 jam awal · daftar masuk, hantar beg 20kg'},
         {t:'11:50', tr:'plane', must:true, name:'亚航 AK882 KUL → DMK 廊曼', name_ms:'AirAsia AK882 KUL → DMK (Don Mueang)',
-          p:'4 个人同一班。飞约 2 小时 15 分，泰国时间 13:05 到（泰国比马来西亚慢 1 小时，手机会自动改）。',
-          p_ms:'Kita berempat naik penerbangan yang sama. Kira-kira 2 jam 15 minit, sampai 13:05 waktu Thailand (Thailand lambat 1 jam daripada Malaysia, jam telefon akan tukar sendiri).'},
+          p:'4 人同班・泰国时间 13:05 到（比马来西亚慢 1 小时）',
+          p_ms:'4 orang sama-sama · sampai 13:05 waktu Thailand (lambat 1 jam daripada Malaysia)'},
         {t:'13:05', tr:'walk', name:'入境、拿行李、买电话卡', name_ms:'Imigresen, ambil beg, beli SIM kad',
-          p:'没买 eSIM 的话，入境大厅有 AIS／TrueMove／dtac 柜台卖游客卡。顺便换一点泰铢现金。',
-          p_ms:'Kalau belum beli eSIM, di dewan ketibaan ada kaunter AIS／TrueMove／dtac yang jual SIM pelancong. Tukar sedikit duit Baht sekali.'},
+          p:'没买 eSIM：入境大厅 AIS／TrueMove／dtac 柜台・换一点泰铢现金',
+          p_ms:'Belum ada eSIM: kaunter AIS／TrueMove／dtac di dewan ketibaan · tukar sikit duit Baht'},
         {t:'14:00', tr:'grab', must:true, name:'Grab 到水门 INDRA CONDOMINIUM', name_ms:'Grab ke INDRA CONDOMINIUM, Pratunam',
-          p:'廊曼到水门约 45–60 分钟，看塞车。4 人＋行李叫 GrabCar XL。高速公路过路费通常乘客付。出发前在 Airbnb 跟屋主说大概几点到。',
-          p_ms:'Don Mueang ke Pratunam kira-kira 45–60 minit, ikut jem. 4 orang dengan beg, panggil GrabCar XL. Tol lebuh raya biasanya penumpang yang bayar. Sebelum bertolak, beritahu tuan rumah dalam Airbnb lebih kurang pukul berapa sampai.',
+          p:'约 45–60 分钟，看塞车・叫 GrabCar XL・过路费通常乘客付・出发前在 Airbnb 告诉屋主几点到',
+          p_ms:'Kira-kira 45–60 minit, ikut jem · panggil GrabCar XL · tol biasanya penumpang bayar · beritahu tuan rumah di Airbnb pukul berapa sampai',
           q:'Indra Condominium Pratunam Bangkok',
-          alt:'不想叫车：机场 A1 巴士到 BTS 莫奇站 Mo Chit 再转 BTS，比较便宜但要搬行李。',
-          alt_ms:'Tak mahu Grab: naik bas A1 dari lapangan terbang ke BTS Mo Chit, kemudian tukar BTS. Lebih murah tapi kena angkat beg.'},
+          alt:'A1 巴士到 BTS 莫奇站 Mo Chit 转 BTS，便宜但要搬行李',
+          alt_ms:'Bas A1 ke BTS Mo Chit, tukar BTS. Murah tapi kena angkat beg.'},
         {t:'15:00', tr:'walk', must:true, name:'入住 Airbnb', name_ms:'Masuk Airbnb',
-          p:'屋主 Arty 当面给钥匙（14:00–18:00）。放好行李休息一下。',
-          p_ms:'Tuan rumah Arty serah kunci sendiri (14:00–18:00). Letak beg dan rehat sekejap.'},
+          p:'屋主 Arty 当面给钥匙（14:00–18:00）',
+          p_ms:'Tuan rumah Arty serah kunci sendiri (14:00–18:00)'},
         {t:'15:30', tr:'walk', name:'午餐（晚一点吃）：水门鸡饭 Go-Ang', name_ms:'Makan tengah hari lewat: nasi ayam Go-Ang Pratunam',
-          p:'就在水门，穿粉红制服的海南鸡饭老店，走路几分钟。',
-          p_ms:'Kedai nasi ayam Hainan lama di Pratunam, pekerjanya pakai baju merah jambu. Jalan kaki beberapa minit saja.',
+          p:'海南鸡饭老店，粉红制服・走路几分钟',
+          p_ms:'Kedai lama, pekerja baju merah jambu · jalan kaki beberapa minit',
           q:'Go-Ang Pratunam Chicken Rice'},
         {t:'16:30', tr:'walk', must:true, name:'四面佛 Erawan Shrine', name_ms:'Erawan Shrine (四面佛)',
-          p:'从水门走路约 15 分钟，在 Central World 旁边，路口小小一座，香火很旺。拜完可以看泰国舞者还愿跳舞。',
-          p_ms:'Jalan kaki kira-kira 15 minit dari Pratunam, sebelah Central World. Tempatnya kecil di simpang jalan tapi ramai orang sembahyang. Boleh tengok penari Thai menari untuk orang yang bayar nazar.',
+          p:'从水门走路约 15 分钟・Central World 旁的路口・可看还愿舞',
+          p_ms:'Jalan kaki kira-kira 15 minit dari Pratunam · simpang sebelah Central World · ada tarian bayar nazar',
           q:'Erawan Shrine Bangkok'},
         {t:'17:00', tr:'walk', name:'Central World／Siam Paragon 逛街吹冷气', name_ms:'Jalan-jalan di Central World／Siam Paragon (sejuk, ada aircond)',
-          p:'两间商场用空中走道连起来，晚餐前在室内逛一下。',
-          p_ms:'Dua pusat beli-belah ini disambung dengan jejantas. Jalan-jalan dalam mall dulu sebelum makan malam.',
+          p:'两间商场有空中走道相连',
+          p_ms:'Dua mall ini disambung dengan jejantas',
           q:'Central World Bangkok'},
         {t:'18:30', tr:'grab', must:true, name:'班塔通路 Banthat Thong 晚餐', name_ms:'Makan malam di Banthat Thong',
-          p:'朱拉隆功大学旁的美食街，约 16:00 开到半夜，18:00–22:00 最多人。从 Siam 一带 Grab 约 10–15 分钟。',
-          p_ms:'Jalan makanan sebelah Universiti Chulalongkorn, buka kira-kira 16:00 hingga tengah malam, paling ramai 18:00–22:00. Dari kawasan Siam naik Grab kira-kira 10–15 minit.',
+          p:'约 16:00 开到半夜・18:00–22:00 最多人・从 Siam Grab 约 10–15 分钟',
+          p_ms:'Buka kira-kira 16:00 hingga tengah malam · paling ramai 18:00–22:00 · dari Siam naik Grab kira-kira 10–15 minit',
           q:'Banthat Thong Road Bangkok'},
-        {t:'21:00', tr:'grab', name:'回住处早点睡', name_ms:'Balik rumah, tidur awal',
-          p:'明天早上可以睡晚一点，中午才集合。', p_ms:'Esok pagi boleh bangun lambat sikit, tengah hari baru berkumpul.'}
+        {t:'21:00', tr:'grab', name:'回住处早点睡', name_ms:'Balik rumah, tidur awal'}
       ]
     },
     {
       d:'2/12', w:'五', c:'trip', k:'美功 · 萤火虫', k_ms:'Maeklong · Kelip-kelip',
       title:'KKday 美功铁道市场＋安帕瓦水上市场・萤火虫',
       title_ms:'KKday: Pasar Keretapi Maeklong＋Pasar Terapung Amphawa＋Kelip-kelip',
-      note:'中午才集合的半天团，早上可以睡晚一点。看火车慢慢开过市场、逛安帕瓦水上市场吃晚餐、晚上坐船看萤火虫。Jw 在 KKday 订：Jw 自己免费、家人 6 折，2 天前可以免费取消。各站时间是大概，以 KKday 订单为准。',
-      note_ms:'Lawatan berkumpulan yang berkumpul tengah hari, jadi pagi boleh bangun lambat. Tengok keretapi lalu perlahan-lahan di tengah pasar, jalan-jalan dan makan malam di pasar terapung Amphawa, malam naik bot tengok kelip-kelip. Jw tempah di KKday: Jw percuma, keluarga dapat diskaun 40%; boleh batal percuma sehingga 2 hari sebelum. Masa di setiap tempat anggaran sahaja, ikut tempahan KKday.',
+      note:'各站时间为大概，以 KKday 订单为准',
+      note_ms:'Masa anggaran saja, ikut tempahan KKday',
       items:[
         {t:'上午', tr:'walk', name:'睡晚一点 · 水门市场／Platinum 逛＋早午餐', name_ms:'Bangun lambat · jalan-jalan Pasar Pratunam／Platinum＋brunch',
-          p:'住处旁边就是水门市场，Platinum 时装商场走路约 10 分钟，便宜衣服很多。附近找早午餐。',
-          p_ms:'Pasar Pratunam betul-betul sebelah rumah, Platinum Fashion Mall jalan kaki kira-kira 10 minit, banyak baju murah. Cari brunch di sekitar.',
+          p:'水门市场就在旁边・Platinum 走路约 10 分钟',
+          p_ms:'Pasar Pratunam sebelah rumah · Platinum jalan kaki kira-kira 10 minit',
           q:'The Platinum Fashion Mall'},
         {t:'11:45', tr:'grab', must:true, name:'Grab 去 MBK', name_ms:'Grab ke MBK',
-          p:'从水门约 10–15 分钟，中午可能塞车，提早一点出门。', p_ms:'Dari Pratunam kira-kira 10–15 minit. Tengah hari mungkin jem, keluar awal sikit.'},
+          p:'从水门约 10–15 分钟・可能塞车，早点出门', p_ms:'Dari Pratunam kira-kira 10–15 minit · mungkin jem, keluar awal'},
         {t:'12:20', tr:'walk', must:true, book:true, name:'MBK 二楼 Donki 前集合', name_ms:'Berkumpul depan Donki, tingkat 2 MBK',
-          p:'时间以 KKday 订单为准。带帽子、防晒、水，穿好走的鞋；晚上河边有蚊子，带防蚊液。',
-          p_ms:'Masa ikut tempahan KKday. Bawa topi, pelindung matahari dan air, pakai kasut yang selesa; malam di tepi sungai ada nyamuk, bawa ubat nyamuk.',
+          p:'带帽子、防晒、水、防蚊液・穿好走的鞋',
+          p_ms:'Bawa topi, pelindung matahari, air, ubat nyamuk · kasut selesa',
           q:'Don Don Donki MBK Center', u:KK_FLT},
         {t:'14:00', tr:'van', must:true, name:'美功铁道市场 Maeklong', name_ms:'Pasar Keretapi Maeklong',
-          p:'菜市场就摆在铁轨两边，火车开过来时摊贩把雨棚收起，火车从菜摊中间慢慢开过去。',
-          p_ms:'Pasar ini betul-betul di atas landasan keretapi. Bila keretapi datang, peniaga lipat kanopi dan keretapi lalu perlahan-lahan di celah gerai sayur.',
+          p:'市场就在铁轨上，火车来时摊贩收起雨棚',
+          p_ms:'Pasar di atas landasan; bila keretapi datang, peniaga lipat kanopi',
           q:'Maeklong Railway Market'},
         {t:'15:30', tr:'walk', must:true, name:'看火车开过市场', name_ms:'Tengok keretapi lalu di pasar',
-          p:'站在导游说的位置，脚不要超过黄线，手机拿稳。', p_ms:'Berdiri di tempat yang pemandu pelancong tunjuk, kaki jangan lepas garisan kuning, pegang telefon elok-elok.'},
+          p:'站导游说的位置・脚不要超过黄线・手机拿稳', p_ms:'Berdiri di tempat yang pemandu tunjuk · kaki jangan lepas garisan kuning · pegang telefon elok-elok'},
         {t:'15:50', tr:'van', name:'出发去安帕瓦', name_ms:'Bertolak ke Amphawa',
-          p:'车程约 30 分钟。', p_ms:'Perjalanan kira-kira 30 minit.'},
+          p:'约 30 分钟', p_ms:'Kira-kira 30 minit'},
         {t:'16:20', tr:'walk', must:true, name:'安帕瓦水上市场 自由时间＋晚餐', name_ms:'Pasar Terapung Amphawa: masa bebas＋makan malam',
-          p:'河两边都是小吃和老木屋，晚餐就在这里吃：烤海鲜、船面、泰式甜品。',
-          p_ms:'Kedua-dua tebing sungai penuh dengan gerai makanan dan rumah kayu lama. Makan malam di sini: makanan laut bakar, mi bot, pencuci mulut Thai.',
+          p:'晚餐在这里吃：烤海鲜、船面、泰式甜品',
+          p_ms:'Makan malam di sini: makanan laut bakar, mi bot, pencuci mulut Thai',
           q:'Amphawa Floating Market'},
         {t:'18:10', tr:'boat', must:true, name:'坐船看萤火虫（约 1 小时）', name_ms:'Naik bot tengok kelip-kelip (kira-kira 1 jam)',
-          p:'天黑后坐船在河道看树上的萤火虫。拍照不要开闪光灯。',
-          p_ms:'Lepas gelap, naik bot di sungai tengok kelip-kelip di pokok. Ambil gambar jangan buka flash.'},
+          p:'拍照不要开闪光灯',
+          p_ms:'Ambil gambar jangan buka flash'},
         {t:'19:30', tr:'van', name:'出发回曼谷', name_ms:'Bertolak balik ke Bangkok'},
         {t:'21:00', tr:'grab', name:'回到 MBK → Grab 回住处', name_ms:'Sampai MBK → Grab balik rumah',
-          p:'预计 21:00 左右回到 MBK，看塞车。从 MBK Grab 回水门约 10–15 分钟。',
-          p_ms:'Dijangka sampai MBK sekitar 21:00, ikut jem. Dari MBK naik Grab balik ke Pratunam kira-kira 10–15 minit.'}
+          p:'到达时间看塞车・Grab 回水门约 10–15 分钟',
+          p_ms:'Masa sampai ikut jem · Grab balik Pratunam kira-kira 10–15 minit'}
       ]
     },
     {
       d:'2/13', w:'六', c:'bkk', k:'🎂 爸爸生日', k_ms:'🎂 Hari jadi Ayah',
-      title:'🎂 爸爸生日 · 乍都乍 → 休息 → 郑王庙日落 → 生日晚餐 → 唐人街',
-      title_ms:'🎂 Hari jadi Ayah · Chatuchak → Rehat → Senja di Wat Arun → Makan malam hari jadi → Chinatown',
-      note:'今天是爸爸生日！乍都乍只在周六日开，早去不热；中午回住处休息。傍晚到河边，在对岸看郑王庙日落、吃生日晚餐，吃完去唐人街逛。',
-      note_ms:'Hari ini hari jadi Ayah! Chatuchak buka hujung minggu sahaja, pergi awal sebelum panas; tengah hari balik rumah rehat. Petang ke tepi sungai, tengok matahari terbenam di Wat Arun dari seberang sungai sambil makan malam hari jadi, lepas makan jalan-jalan di Chinatown.',
+      title:'🎂 爸爸生日 · 乍都乍 → 郑王庙日落 → 唐人街',
+      title_ms:'🎂 Hari jadi Ayah · Chatuchak → Senja Wat Arun → Chinatown',
+      note:'', note_ms:'',
       items:[
         {t:'09:00', tr:'bts', must:true, name:'乍都乍周末市集 Chatuchak', name_ms:'Pasar Hujung Minggu Chatuchak',
-          p:'只有周六日开，09:00–18:00。BTS 莫奇站 Mo Chit 或 MRT 乍都乍公园站，或直接 Grab。很大，先约好走散在哪个出口集合。椰子冰淇淋、泰式奶茶边走边吃。',
-          p_ms:'Buka Sabtu dan Ahad sahaja, 09:00–18:00. Naik BTS ke Mo Chit atau MRT ke Chatuchak Park, atau terus Grab. Pasar ini sangat besar, janji dulu kalau terpisah jumpa di pintu mana. Aiskrim kelapa dan teh susu Thai, makan sambil jalan.',
+          p:'只开周六日 09:00–18:00・BTS 莫奇站 Mo Chit／MRT 乍都乍公园站／Grab・先约好走散集合点',
+          p_ms:'Sabtu & Ahad saja, 09:00–18:00 · BTS Mo Chit／MRT Chatuchak Park／Grab · janji dulu tempat jumpa kalau terpisah',
           q:'Chatuchak Weekend Market'},
-        {t:'13:00', tr:'grab', name:'回住处休息', name_ms:'Balik rumah rehat',
-          p:'中午太热，回去冲凉、睡一下。', p_ms:'Tengah hari terlalu panas, balik mandi dan tidur sekejap.'},
+        {t:'13:00', tr:'grab', name:'回住处休息', name_ms:'Balik rumah rehat'},
         {t:'17:30', tr:'grab', must:true, name:'到 Tha Tien 码头一带河边', name_ms:'Sampai tepi sungai di kawasan jeti Tha Tien',
-          p:'从水门 Grab 约 25–35 分钟，周六傍晚会塞车，提早出门。',
-          p_ms:'Dari Pratunam naik Grab kira-kira 25–35 minit. Petang Sabtu jem, keluar awal.',
+          p:'从水门约 25–35 分钟・周六傍晚塞车，早点出门',
+          p_ms:'Dari Pratunam kira-kira 25–35 minit · petang Sabtu jem, keluar awal',
           q:'Tha Tien Pier'},
         {t:'18:20', tr:'walk', must:true, name:'在河对岸看郑王庙 Wat Arun 日落', name_ms:'Tengok matahari terbenam di Wat Arun dari seberang sungai',
-          p:'日落约 18:20。不用过河进去，从 Tha Tien 这边看郑王庙最漂亮，天黑后还会亮灯。',
-          p_ms:'Matahari terbenam sekitar 18:20. Tak perlu seberang dan masuk; dari sebelah Tha Tien, Wat Arun paling cantik, lepas gelap lampunya menyala.',
+          p:'日落约 18:20・在 Tha Tien 这边看，不用过河・天黑后亮灯',
+          p_ms:'Matahari terbenam sekitar 18:20 · tengok dari Tha Tien, tak perlu seberang · lepas gelap lampu menyala',
           q:'Wat Arun',
-          alt:'另一个看日落的地方：金山寺 Golden Mount，爬约 300 阶到顶，可以看曼谷老城。',
-          alt_ms:'Tempat lain untuk tengok matahari terbenam: Golden Mount, naik kira-kira 300 anak tangga ke puncak, nampak bandar lama Bangkok.'},
+          alt:'金山寺 Golden Mount 看日落，爬约 300 阶',
+          alt_ms:'Golden Mount: tengok senja, naik kira-kira 300 anak tangga'},
         {t:'18:30', tr:'walk', must:true, book:true, name:'🎂 爸爸生日晚餐（河景餐厅，要订位）', name_ms:'🎂 Makan malam hari jadi Ayah (restoran tepi sungai, perlu tempah)',
-          p:'候选：① Supanniga Eating Room ② Sala Rattanakosin ③ The Deck，都在 Tha Tien 一带，边吃边看郑王庙。蛋糕自备，或订位时请餐厅准备。',
-          p_ms:'Pilihan: ① Supanniga Eating Room ② Sala Rattanakosin ③ The Deck, semuanya di kawasan Tha Tien, makan sambil tengok Wat Arun. Kek bawa sendiri, atau minta restoran sediakan masa tempah.',
+          p:'候选：① Supanniga Eating Room ② Sala Rattanakosin ③ The Deck，都在 Tha Tien・蛋糕自备或请餐厅准备',
+          p_ms:'Pilihan: ① Supanniga Eating Room ② Sala Rattanakosin ③ The Deck, semua di Tha Tien · kek bawa sendiri atau minta restoran sediakan',
           q:'Supanniga Eating Room Tha Tien',
-          alt:'河景餐厅订不到：生日晚餐直接在唐人街 T&K Seafood 吃（大圆桌海鲜，不用订位但要排队）。',
-          alt_ms:'Kalau restoran tepi sungai penuh: makan malam hari jadi terus di T&K Seafood, Chinatown (makanan laut meja bulat besar, tak perlu tempah tapi kena beratur).'},
+          alt:'订不到：唐人街 T&K Seafood，不用订位但要排队',
+          alt_ms:'Kalau penuh: T&K Seafood, Chinatown, tak perlu tempah tapi kena beratur'},
         {t:'20:30', tr:'grab', name:'唐人街 耀华力路 Yaowarat', name_ms:'Chinatown, Yaowarat Road',
-          p:'从河边 Grab 约 10 分钟。晚上整条路都是路边摊和甜品；2/13 是农历初八，通常有灯饰，庆典是否举办看当年公告。',
-          p_ms:'Dari tepi sungai naik Grab kira-kira 10 minit. Waktu malam sepanjang jalan penuh gerai dan pencuci mulut. 13/2 ialah hari kelapan Tahun Baru Cina, biasanya ada lampu hiasan; ada perayaan atau tidak, ikut pengumuman tahun itu.',
+          p:'从河边 Grab 约 10 分钟・路边摊、甜品・农历初八通常有灯饰，庆典看当年公告',
+          p_ms:'Dari tepi sungai naik Grab kira-kira 10 minit · gerai, pencuci mulut · hari ke-8 Tahun Baru Cina biasanya ada lampu hiasan; perayaan ikut pengumuman tahun itu',
           q:'Yaowarat Road'},
         {t:'22:00', tr:'mrt', name:'回住处', name_ms:'Balik rumah',
-          p:'Grab 回住处，或坐 MRT 龙莲寺站 Wat Mangkon。', p_ms:'Naik Grab balik, atau naik MRT dari stesen Wat Mangkon.'}
+          p:'Grab，或 MRT 龙莲寺站 Wat Mangkon', p_ms:'Grab, atau MRT dari stesen Wat Mangkon'}
       ]
     },
     {
       d:'2/14', w:'日', c:'bkk', k:'ICONSIAM · 夜市', k_ms:'ICONSIAM · Pasar malam',
-      title:'情人节 · 睡晚一点 → ICONSIAM → Jodd Fairs 夜市',
-      title_ms:'Hari Valentine · Bangun lambat → ICONSIAM → Pasar malam Jodd Fairs',
-      note:'2/14 情人节，不另外订餐厅：下午逛 ICONSIAM，晚上去 Jodd Fairs 夜市吃。明天中午要退房，回来先收行李。',
-      note_ms:'14/2 Hari Valentine, tak tempah restoran: petang jalan-jalan di ICONSIAM, malam makan di pasar malam Jodd Fairs. Esok tengah hari kena keluar rumah, balik nanti kemas beg dulu.',
+      title:'情人节 · ICONSIAM → Jodd Fairs 夜市',
+      title_ms:'Hari Valentine · ICONSIAM → Pasar malam Jodd Fairs',
+      note:'', note_ms:'',
       items:[
-        {t:'上午', tr:'walk', name:'睡晚一点，附近吃早午餐', name_ms:'Bangun lambat, brunch dekat rumah',
-          p:'连玩三天，早上好好休息。', p_ms:'Sudah tiga hari berjalan, pagi ini rehat puas-puas.'},
+        {t:'上午', tr:'walk', name:'睡晚一点，附近吃早午餐', name_ms:'Bangun lambat, brunch dekat rumah'},
         {t:'14:00', tr:'grab', must:true, name:'ICONSIAM', name_ms:'ICONSIAM',
-          p:'河边的大商场，G 楼有室内水上市场美食区（SookSiam），逛累可以坐着吹冷气。从水门 Grab 约 25–35 分钟。傍晚到河边看夜景。',
-          p_ms:'Pusat beli-belah besar di tepi sungai. Tingkat G ada kawasan makanan pasar terapung dalam bangunan (SookSiam), penat boleh duduk dalam aircond. Dari Pratunam naik Grab kira-kira 25–35 minit. Petang keluar ke tepi sungai tengok pemandangan malam.',
+          p:'从水门约 25–35 分钟・G 楼室内水上市场美食区 SookSiam・傍晚看河边夜景',
+          p_ms:'Dari Pratunam kira-kira 25–35 minit · tingkat G: makanan pasar terapung SookSiam · petang tengok pemandangan sungai',
           q:'ICONSIAM'},
         {t:'18:30', tr:'grab', must:true, name:'Jodd Fairs Ratchada 夜市', name_ms:'Pasar malam Jodd Fairs Ratchada',
-          p:'新址在 Big C Ratchada 旁边（拉玛九旧址已关）。MRT Thailand Cultural Centre 站 4 号出口走路就到，或直接 Grab。必吃火山排骨（Leng Saap），一大盘适合 4 个人分。周日人多，看好包包。',
-          p_ms:'Tempat baru di sebelah Big C Ratchada (tapak lama Rama 9 dah tutup). Jalan kaki dari MRT Thailand Cultural Centre, pintu keluar 4, atau terus Grab. Wajib cuba Leng Saap (tulang babi “gunung berapi”), satu pinggan besar cukup untuk 4 orang. Hari Ahad ramai orang, jaga beg.',
+          p:'新址：Big C Ratchada 旁（拉玛九旧址已关）・MRT Thailand Cultural Centre 站 4 号出口或 Grab・火山排骨 Leng Saap 一大盘够 4 人',
+          p_ms:'Tempat baru: sebelah Big C Ratchada (tapak lama Rama 9 dah tutup) · MRT Thailand Cultural Centre pintu keluar 4, atau Grab · Leng Saap (tulang babi) satu pinggan besar cukup 4 orang',
           q:'Jodd Fairs Ratchada'},
         {t:'21:00', tr:'grab', name:'回住处收行李', name_ms:'Balik rumah, kemas beg',
-          p:'明天中午 12:00 前退房，今晚先把行李收好。', p_ms:'Esok kena keluar rumah sebelum 12:00 tengah hari, malam ini kemas beg dulu.'}
+          p:'明天中午 12:00 前退房', p_ms:'Esok keluar rumah sebelum 12:00 tengah hari'}
       ]
     },
     {
       d:'2/15', w:'一', c:'bkk', k:'回程 · Jw 留下', k_ms:'Balik · Jw tinggal',
       title:'伴手礼 → 退房 → 廊曼回吉隆坡', title_ms:'Beli ole-ole → Daftar keluar → Don Mueang balik ke KL',
-      note:'早上走路去 Big C 买伴手礼，中午前退房。曼谷下午会塞车，提早 3.5 小时出发去廊曼。Jw 不跟家人回去，留在曼谷（2/16–2/17 去泰国办公室，2/18 自己飞台北）。',
-      note_ms:'Pagi jalan kaki ke Big C beli ole-ole, keluar rumah sebelum tengah hari. Petang Bangkok jem, jadi bertolak ke Don Mueang 3.5 jam awal. Jw tak balik bersama keluarga, dia tinggal di Bangkok (16–17/2 ke pejabat Thailand, 18/2 terbang sendiri ke Taipei).',
+      note:'', note_ms:'',
       items:[
         {t:'09:30', tr:'walk', name:'走路去 Big C Ratchadamri 买伴手礼', name_ms:'Jalan kaki ke Big C Ratchadamri beli ole-ole',
-          p:'走路约 15 分钟。干果、零食、调味包、泰式奶茶粉；药妆可以看 Boots、Watsons。',
-          p_ms:'Jalan kaki kira-kira 15 minit. Buah kering, snek, perencah, serbuk teh susu Thai; barang farmasi boleh tengok di Boots, Watsons.',
+          p:'走路约 15 分钟・干果、零食、调味包、泰式奶茶粉・药妆看 Boots、Watsons',
+          p_ms:'Jalan kaki kira-kira 15 minit · buah kering, snek, perencah, serbuk teh susu Thai · barang farmasi di Boots, Watsons',
           q:'Big C Ratchadamri'},
         {t:'12:00', tr:'walk', must:true, name:'退房', name_ms:'Daftar keluar (check-out)',
-          p:'12:00 前退房。公寓没有前台，行李能不能放到 13:15 要先问屋主；不行就带着行李在附近吃午饭。出门前检查护照。',
-          p_ms:'Keluar sebelum 12:00. Kondo ini tiada kaunter depan; boleh tumpang letak beg sampai 13:15 atau tidak, kena tanya tuan rumah dulu. Kalau tak boleh, bawa beg pergi makan tengah hari dekat-dekat. Periksa pasport sebelum keluar.'},
+          p:'12:00 前・检查护照・行李能否寄放到 13:15 先问屋主，不行就带着去吃午饭',
+          p_ms:'Sebelum 12:00 · periksa pasport · tanya tuan rumah boleh letak beg sampai 13:15 atau tak; kalau tak, bawa beg pergi makan'},
         {t:'13:15', tr:'grab', must:true, name:'出发去廊曼 DMK', name_ms:'Bertolak ke Don Mueang (DMK)',
-          p:'提早约 3.5 小时出发，周一下午可能塞车。叫 GrabCar XL 放行李。',
-          p_ms:'Bertolak kira-kira 3.5 jam awal, petang Isnin mungkin jem. Panggil GrabCar XL supaya muat beg.'},
+          p:'周一下午可能塞车・叫 GrabCar XL',
+          p_ms:'Petang Isnin mungkin jem · panggil GrabCar XL'},
         {t:'14:30', tr:'walk', name:'报到、托运', name_ms:'Daftar masuk, hantar beg',
-          p:'亚航在廊曼 T1 国际线。20kg 那件行李记得过磅，免税店买东西注意手提 7kg。',
-          p_ms:'AirAsia di Don Mueang guna Terminal 1 (antarabangsa). Beg 20kg ingat timbang dulu; kalau beli di kedai bebas cukai, ingat had beg tangan 7kg.'},
+          p:'廊曼 T1 国际线・20kg 行李先过磅・买免税品注意手提 7kg',
+          p_ms:'Don Mueang Terminal 1 (antarabangsa) · timbang beg 20kg dulu · beli bebas cukai, ingat had beg tangan 7kg'},
         {t:'16:50', tr:'plane', must:true, name:'亚航 AK887 DMK → KUL', name_ms:'AirAsia AK887 DMK → KUL',
-          p:'爸爸、妈妈、弟弟三个人。马来西亚时间 20:10 到吉隆坡 T2。',
-          p_ms:'Ayah, Ibu dan Adik bertiga. Sampai KLIA T2 pukul 20:10 waktu Malaysia.'},
+          p:'爸爸、妈妈、弟弟・马来西亚时间 20:10 到吉隆坡 T2',
+          p_ms:'Ayah, Ibu, Adik · sampai KLIA T2 20:10 waktu Malaysia'},
         {split:'Jw 自己', split_ms:'Jw sendiri'},
         {t:'2/16–17', tr:'bts', name:'Jw 去泰国办公室', name_ms:'Jw ke pejabat Thailand',
-          p:'2/15 起 Jw 自己另外住（住宿还没订）。', p_ms:'Mulai 15/2 Jw tinggal di tempat lain (penginapan belum tempah).'},
+          p:'2/15 起另外住（住宿还没订）', p_ms:'Mulai 15/2 tinggal tempat lain (belum tempah)'},
         {t:'2/18', tr:'plane', name:'Jw 曼谷 → 台北', name_ms:'Jw Bangkok → Taipei',
-          p:'长荣 14:35 BKK → 19:15 桃园 T2，含 23kg 托运。机票 12 月再买。',
-          p_ms:'EVA Air 14:35 BKK → 19:15 Taoyuan T2, termasuk bagasi 23kg. Tiket beli bulan Disember.'}
+          p:'长荣 14:35 BKK → 19:15 桃园 T2・含 23kg 托运・机票 12 月买',
+          p_ms:'EVA Air 14:35 BKK → 19:15 Taoyuan T2 · termasuk bagasi 23kg · tiket beli bulan Disember'}
       ]
     }
   ];
@@ -819,36 +804,36 @@ html[lang="ms"] .mrow,html[lang="ms"] .conv .crow{grid-template-columns:78px 1fr
   /* t＝标题，s＝说明，b＝显示“要先订” */
   var TODO = [
     {t:'家人买机票（已买）', t_ms:'Tiket kapal terbang keluarga (sudah beli)', b:true,
-      s:'去 2/11 AK882 11:50（跟 Jw 同班）、回 2/15 AK887 16:50；一件 20kg 托运', s_ms:'Pergi 11/2 AK882 11:50 (sama dengan Jw), balik 15/2 AK887 16:50; satu beg 20kg'},
+      s:'去 2/11 AK882 11:50・回 2/15 AK887 16:50・20kg 托运一件', s_ms:'Pergi 11/2 AK882 11:50 · balik 15/2 AK887 16:50 · satu beg 20kg'},
     {t:'Jw 买 KUL → DMK（已买）', t_ms:'Jw beli KUL → DMK (sudah beli)', b:true,
-      s:'AK882 2/11 11:50 → 13:05 廊曼，含托运', s_ms:'AK882 11/2 11:50 → 13:05 Don Mueang, termasuk bagasi'},
+      s:'2/11 AK882 11:50 → 13:05 廊曼・含托运', s_ms:'11/2 AK882 11:50 → 13:05 Don Mueang · termasuk bagasi'},
     {t:'Jw 买 2/18 BKK → TPE', t_ms:'Jw beli BKK → TPE 18/2', b:true,
-      s:'长荣 14:35 → 19:15 桃园 T2，含 23kg；12 月买', s_ms:'EVA Air 14:35 → 19:15 Taoyuan T2, termasuk 23kg; beli bulan Disember'},
+      s:'长荣 14:35 → 19:15 桃园 T2・含 23kg・12 月买', s_ms:'EVA Air 14:35 → 19:15 Taoyuan T2 · termasuk 23kg · beli bulan Disember'},
     {t:'订住宿（已订）', t_ms:'Tempah penginapan (sudah tempah)', b:true,
-      s:'Airbnb 水门 INDRA CONDOMINIUM，2/11–2/15，4 人', s_ms:'Airbnb INDRA CONDOMINIUM, Pratunam, 11/2–15/2, 4 orang'},
+      s:'水门 INDRA CONDOMINIUM・2/11–2/15・4 人', s_ms:'INDRA CONDOMINIUM, Pratunam · 11/2–15/2 · 4 orang'},
     {t:'回复屋主', t_ms:'Balas mesej tuan rumah', b:true,
-      s:'抵达时间、退房时间、人数、每人护照号码／国籍／名字／性别（泰国 TM30 规定）；问 2/15 退房后能不能寄放行李',
-      s_ms:'Masa sampai, masa keluar, bilangan orang, nombor pasport／warganegara／nama／jantina setiap orang (peraturan TM30 Thailand); tanya boleh tumpang letak beg selepas keluar pada 15/2 atau tidak'},
+      s:'抵达／退房时间、人数、每人护照号码／国籍／名字／性别（泰国 TM30）・问 2/15 退房后能否寄放行李',
+      s_ms:'Masa sampai／keluar, bilangan orang, nombor pasport／warganegara／nama／jantina setiap orang (TM30 Thailand) · tanya boleh letak beg selepas keluar 15/2 atau tak'},
     {t:'Jw 2/15–2/18 住宿', t_ms:'Penginapan Jw 15/2–18/2', b:true,
-      s:'家人回去后 Jw 自己住的地方，还没订', s_ms:'Tempat Jw tinggal selepas keluarga balik, belum tempah'},
+      s:'还没订', s_ms:'Belum tempah'},
     {t:'Jw 在 KKday 订美功＋安帕瓦萤火虫团', t_ms:'Jw tempah lawatan Maeklong＋kelip-kelip Amphawa di KKday', b:true,
-      s:'2/12（五）KKday 商品 152911、方案 1946313（只有周五至周日）；Jw 免费、家人 6 折；2 天前可以免费取消',
-      s_ms:'12/2 (Jumaat), produk KKday 152911, pakej 1946313 (Jumaat–Ahad sahaja); Jw percuma, keluarga diskaun 40%; boleh batal percuma sehingga 2 hari sebelum'},
+      s:'2/12（五）商品 152911・方案 1946313（只有周五至周日）・Jw 免费、家人 6 折・2 天前可免费取消',
+      s_ms:'12/2 (Jumaat), produk 152911 · pakej 1946313 (Jumaat–Ahad saja) · Jw percuma, keluarga diskaun 40% · batal percuma sehingga 2 hari sebelum'},
     {t:'2/13 爸爸生日晚餐订位＋蛋糕', t_ms:'Tempah makan malam hari jadi Ayah 13/2＋kek', b:true,
-      s:'河景餐厅候选：Supanniga Eating Room／Sala Rattanakosin／The Deck（Tha Tien 一带，看郑王庙日落）；订不到就唐人街 T&K Seafood。蛋糕自备或请餐厅准备',
-      s_ms:'Pilihan restoran tepi sungai: Supanniga Eating Room／Sala Rattanakosin／The Deck (kawasan Tha Tien, tengok senja di Wat Arun); kalau penuh, T&K Seafood di Chinatown. Kek bawa sendiri atau minta restoran sediakan'},
+      s:'候选：Supanniga Eating Room／Sala Rattanakosin／The Deck・订不到：唐人街 T&K Seafood・蛋糕自备或请餐厅准备',
+      s_ms:'Pilihan: Supanniga Eating Room／Sala Rattanakosin／The Deck · kalau penuh: T&K Seafood, Chinatown · kek bawa sendiri atau minta restoran sediakan'},
     {t:'买 eSIM／泰国电话卡', t_ms:'Beli eSIM／SIM kad Thailand',
-      s:'出发前买 eSIM，或到廊曼机场柜台买游客卡', s_ms:'Beli eSIM sebelum bertolak, atau beli SIM pelancong di kaunter lapangan terbang Don Mueang'},
+      s:'出发前买，或到廊曼机场柜台买', s_ms:'Beli sebelum bertolak, atau di kaunter Don Mueang'},
     {t:'下载 Grab', t_ms:'Muat turun Grab',
-      s:'先绑好卡；4 人＋行李叫 GrabCar XL', s_ms:'Daftar kad dulu; 4 orang dengan beg panggil GrabCar XL'},
+      s:'先绑卡・4 人＋行李叫 GrabCar XL', s_ms:'Daftar kad dulu · 4 orang dengan beg panggil GrabCar XL'},
     {t:'带防蚊液', t_ms:'Bawa ubat nyamuk',
-      s:'2/12 晚上坐船看萤火虫，河边蚊子多', s_ms:'Malam 12/2 naik bot tengok kelip-kelip, tepi sungai banyak nyamuk'},
+      s:'2/12 晚上河边用', s_ms:'Untuk malam 12/2 di tepi sungai'},
     {t:'换一点泰铢现金', t_ms:'Tukar sedikit duit Baht',
-      s:'路边摊、夜市、水上市场都用现金', s_ms:'Gerai tepi jalan, pasar malam dan pasar terapung guna tunai'},
+      s:'路边摊、夜市、水上市场用', s_ms:'Untuk gerai, pasar malam, pasar terapung'},
     {t:'防晒、帽子、水壶', t_ms:'Pelindung matahari, topi, botol air',
-      s:'2 月白天约 33°C；也带小外套，商场冷气很强', s_ms:'Siang bulan Februari kira-kira 33°C; bawa jaket nipis juga, aircond dalam mall sangat sejuk'},
+      s:'白天约 33°C・带小外套，商场冷', s_ms:'Siang kira-kira 33°C · bawa jaket nipis, mall sejuk'},
     {t:'护照有效期', t_ms:'Tarikh luput pasport',
-      s:'入境泰国护照要有 6 个月以上效期', s_ms:'Untuk masuk Thailand, pasport mesti sah lebih 6 bulan'}
+      s:'要有 6 个月以上效期', s_ms:'Mesti sah lebih 6 bulan'}
   ];
 
   /* n＝名字，s＝说明，q＝Google Maps 搜索词 */
@@ -857,7 +842,7 @@ html[lang="ms"] .mrow,html[lang="ms"] .conv .crow{grid-template-columns:78px 1fr
       {n:'船面 Boat Noodle', n_ms:'Mi bot (Boat Noodle)', s:'胜利纪念碑 船面巷', s_ms:'Lorong mi bot, Victory Monument', q:'Boat Noodle Alley Victory Monument'},
       {n:'Thipsamai 泰式炒河粉', n_ms:'Thipsamai Pad Thai', s:'老字号 Pad Thai', s_ms:'Kedai Pad Thai lama', q:'Thipsamai Pad Thai'},
       {n:'芒果糯米饭', n_ms:'Pulut mangga', s:'Mae Varee 通罗', s_ms:'Mae Varee, Thong Lo', q:'Mae Varee Mango Sticky Rice'},
-      {n:'冬阴功', n_ms:'Tom yam', s:'酸辣虾汤 各大餐厅都有', s_ms:'Sup udang masam pedas, ada di banyak restoran', q:'Tom Yum Goong Bangkok'},
+      {n:'冬阴功', n_ms:'Tom yam', s:'酸辣虾汤', s_ms:'Sup udang masam pedas', q:'Tom Yum Goong Bangkok'},
       {n:'海南鸡饭', n_ms:'Nasi ayam Hainan', s:'Go-Ang 水门 粉红制服', s_ms:'Go-Ang Pratunam, baju merah jambu', q:'Go-Ang Pratunam Chicken Rice'}
     ]},
     {area:'美食街 · 唐人街 · 夜市', area_ms:'Jalan makanan · Chinatown · Pasar malam', c:'trip', items:[
@@ -870,18 +855,18 @@ html[lang="ms"] .mrow,html[lang="ms"] .conv .crow{grid-template-columns:78px 1fr
   ];
 
   var OPTIONS = [
-    {area:'一日游', area_ms:'Lawatan sehari', fit:'换一天或换口味', fit_ms:'Tukar hari atau cuba lain', items:[
-      {n:'Safari World', s:'野生动物园 适合全家', s_ms:'Taman haiwan liar, sesuai satu keluarga', q:'Safari World Bangkok'}
+    {area:'一日游', area_ms:'Lawatan sehari', items:[
+      {n:'Safari World', s:'野生动物园', s_ms:'Taman haiwan liar', q:'Safari World Bangkok'}
     ]},
-    {area:'河边 · 日落', area_ms:'Tepi sungai · Senja', fit:'傍晚', fit_ms:'Petang', items:[
+    {area:'河边 · 日落', area_ms:'Tepi sungai · Senja', items:[
       {n:'金山寺 Golden Mount', n_ms:'Golden Mount', s:'看日落 爬约 300 阶', s_ms:'Tengok senja, kira-kira 300 anak tangga', q:'Golden Mount Wat Saket'},
       {n:'Asiatique The Riverfront', s:'河边夜市 摩天轮', s_ms:'Pasar malam tepi sungai, roda Ferris', q:'Asiatique The Riverfront'}
     ]},
-    {area:'太热或下雨', area_ms:'Terlalu panas atau hujan', fit:'室内', fit_ms:'Dalam bangunan', items:[
+    {area:'太热或下雨', area_ms:'Terlalu panas atau hujan', items:[
       {n:'SEA LIFE Bangkok Ocean World', s:'Siam Paragon 地下 水族馆', s_ms:'Akuarium di bawah Siam Paragon', q:'SEA LIFE Bangkok Ocean World'},
       {n:'MBK Center', s:'平价商场 伴手礼', s_ms:'Mall murah, ole-ole', q:'MBK Center'},
       {n:'泰式按摩', n_ms:'Urut Thai', s:'住处附近 泰式／脚底按摩', s_ms:'Urut Thai／urut kaki dekat rumah', q:'Thai massage Pratunam'},
-      {n:'Health Land Spa', s:'连锁按摩 环境好', s_ms:'Spa rangkaian, tempat selesa', q:'Health Land Spa Bangkok'},
+      {n:'Health Land Spa', s:'连锁按摩', s_ms:'Spa rangkaian', q:'Health Land Spa Bangkok'},
       {n:'Terminal 21 Asok', s:'美食街便宜', s_ms:'Medan selera murah', q:'Terminal 21 Asok'}
     ]}
   ];
@@ -903,7 +888,7 @@ html[lang="ms"] .mrow,html[lang="ms"] .conv .crow{grid-template-columns:78px 1fr
 
   function renderDay(){
     var d = DAYS[state.day];
-    var html = '<div class="day-title"><div class="row"><span class="tag '+CTRY[d.c].c+'">'+esc(tx(CTRY[d.c],'n'))+'</span><h3>'+esc(tx(d,'title'))+'</h3></div><p>'+esc(tx(d,'note'))+'</p></div><ol class="tl">';
+    var html = '<div class="day-title"><div class="row"><span class="tag '+CTRY[d.c].c+'">'+esc(tx(CTRY[d.c],'n'))+'</span><h3>'+esc(tx(d,'title'))+'</h3></div>'+(tx(d,'note') ? '<p>'+esc(tx(d,'note'))+'</p>' : '')+'</div><ol class="tl">';
     d.items.forEach(function(it, idx){
       if (it.split){ html += '<li class="split">'+esc(tx(it,'split'))+'</li>'; return; }
       var tr = TR[it.tr];
@@ -972,7 +957,7 @@ html[lang="ms"] .mrow,html[lang="ms"] .conv .crow{grid-template-columns:78px 1fr
         }).join('')+'</div></div>';
     }).join('');
     document.getElementById('options-list').innerHTML = OPTIONS.map(function(g){
-      return '<div class="opt-group"><h3>'+esc(tx(g,'area'))+'<span class="fit">'+esc(tx(g,'fit'))+'</span></h3><div class="places">'+
+      return '<div class="opt-group"><h3>'+esc(tx(g,'area'))+'</h3><div class="places">'+
         g.items.map(function(p){
           return '<a class="place" href="'+map(p.q || p.n)+'" target="_blank" rel="noopener">'+esc(tx(p,'n'))+'<span class="note">'+esc(tx(p,'s'))+'</span></a>';
         }).join('')+'</div></div>';
